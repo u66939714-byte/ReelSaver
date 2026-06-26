@@ -1,0 +1,6 @@
+{
+  "name": "ReelSaver",
+  "description": "Download Instagram Reels videos quickly and easily with ReelSaver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
